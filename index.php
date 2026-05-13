@@ -14,7 +14,7 @@ if($frequencia < 75){
 }
 else{
     if($media>=6){
-        echo "Aprovado";
+        echo "Aprovado!";
     }
     else{
         $rec = readline("Digite a nota da recuperação: ");
