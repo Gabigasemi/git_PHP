@@ -10,7 +10,7 @@ $media = ($n1+$n2+$n3+$n4)/4;
 echo "A média das quatro notas é ".$media;
 
 if($frequencia < 75){
-    echo "Repr por falta falta";
+    echo "Re por falta falta";
 }
 else{
     if($media>=6){
